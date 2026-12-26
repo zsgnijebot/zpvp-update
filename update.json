@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "notes": "New ZPVP build",
+  "version": "1.1.0",
+  "notes": "Borderless window, capes and item physics fixes; hold-K emote wheel with new emotes; 3D cosmetics; custom crosshair and waypoints.",
   "mod": {
     "url": "zpvp.jar",
-    "sha256": "94fdda6b39c28df32a0713236112edc03913486db4e4498ee1779ce3c8c11176"
+    "sha256": "2350a4d24a95ad6f3dcaeb8457fa2ec00a2bf64acd702aa2f9cddbac132d4093"
   }
 }
